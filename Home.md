@@ -17,7 +17,7 @@ datasets = [
 ]
 ```
 
-Check the globalTag in `Extractor_MTT_MC_semimu.py` and `Extractor_MTT_MC_semie.py` files.
+Check the [globalTag](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideFrontierConditions) in `Extractor_MTT_MC_semimu.py` and `Extractor_MTT_MC_semie.py` files.
 
 Create your crab configuration files `.cfg` and submit your jobs by running the following command:
 ```bash
@@ -28,7 +28,7 @@ This creates automatically a crab config file for each channel under study, i. e
 
 ## Running on data
 
-Edit the `createAndRunMCCrab.py` file and add the datasets that you want to run on, the working directory name and the globalTag :
+Edit the `createAndRunMCCrab.py` file and add the datasets that you want to run on, the working directory name and the [globalTag](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideFrontierConditions):
 ```json
 datasets = [
     ["/myDatasetPath1", "myWorkingDirName1", "myGlobalTag1"],
