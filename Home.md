@@ -8,7 +8,7 @@ src> cd Extractors/MttExtractorAnalysis/test
 
 ## Running on MC
 
-Edit the +createAndRunMCCrab.py+ file and add the datasets that you want to run on and the working directory name :
+Edit the *createAndRunMCCrab.py* file and add the datasets that you want to run on and the working directory name :
 
 `datasets = [
     ["/myDatasetPath1", "myWorkingDirName1"],
