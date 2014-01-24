@@ -1,1 +1,35 @@
-Welcome to the MttExtractorAnalysis wiki!
+# Mtt Extractors How-to
+
+Once Mtt Extractor has been setup, following the instructions [here](https://github.com/IPNL-CMS/MttExtractorAnalysis), you can start using the tool as indicated bellow.
+
+```bash
+src> cd Extractors/MttExtractorAnalysis/test
+```
+
+## Running on MC
+
+Edit the *createAndRunMCCrab.py* file and add the datasets that you want to run on and the working directory name :
+`datasets = [
+    ["/myDatasetPath", "myWorkingDirName"],
+]`
+
+Check the globalTag in *Extractor_MTT_MC_semimu.py* and *Extractor_MTT_MC_semie.py* files.
+
+Create your crab configuration files *.cfg* and submit your jobs by running the following command:
+```bash
+test> ./createAndRunMCCrab.py --run
+```
+This creates automatically a crab config file for each channel under study, i. e. following both *Extractor_MTT_MC_semimu.py* and *Extractor_MTT_MC_semie.py* python configurations files.
+
+
+## Running on data
+
+Edit the *createAndRunMCCrab.py* file and add the datasets that you want to run on, the working directory name and the globalTag :
+`datasets = [
+    ["/myDatasetPath", "myWorkingDirName", "myGlobalTag"],
+]`
+
+Create your crab configuration files *.cfg* and submit your jobs by running the following command:
+```bash
+test> ./createAndRunDataCrab.py --run
+```
