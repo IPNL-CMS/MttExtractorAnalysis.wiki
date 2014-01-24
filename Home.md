@@ -10,7 +10,8 @@ src> cd Extractors/MttExtractorAnalysis/test
 
 Edit the *createAndRunMCCrab.py* file and add the datasets that you want to run on and the working directory name :
 `datasets = [
-    ["/myDatasetPath", "myWorkingDirName"],
+["/myDatasetPath1", "myWorkingDirName1"],
+["/myDatasetPath2", "myWorkingDirName2"],
 ]`
 
 Check the globalTag in *Extractor_MTT_MC_semimu.py* and *Extractor_MTT_MC_semie.py* files.
@@ -26,7 +27,8 @@ This creates automatically a crab config file for each channel under study, i. e
 
 Edit the *createAndRunMCCrab.py* file and add the datasets that you want to run on, the working directory name and the globalTag :
 `datasets = [
-    ["/myDatasetPath", "myWorkingDirName", "myGlobalTag"],
+["/myDatasetPath1", "myWorkingDirName1"],
+["/myDatasetPath2", "myWorkingDirName2"],
 ]`
 
 Create your crab configuration files *.cfg* and submit your jobs by running the following command:
