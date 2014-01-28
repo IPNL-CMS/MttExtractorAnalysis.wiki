@@ -28,7 +28,7 @@ This creates automatically a crab config file for each channel under study, i. e
 
 ## Running on data
 
-Edit the `createAndRunMCCrab.py` file and add the datasets that you want to run on, the working directory name and the [globalTag](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideFrontierConditions):
+Edit the `createAndRunDataCrab.py` file and add the datasets that you want to run on, the working directory name and the [globalTag](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideFrontierConditions):
 ```json
 datasets = [
     ["/myDatasetPath1", "myWorkingDirName1", "myGlobalTag1"],
