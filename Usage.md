@@ -40,3 +40,25 @@ Create your crab configuration files `.cfg` and submit your jobs by running the 
 ```bash
 test> ./createAndRunDataCrab.py --run
 ```
+
+## Create a list of your generated Extractuples
+
+One your crab jobs are done, you can create a list of the obtained output rootfiles.
+
+First, create a folder where you will store your output lists:
+```bash
+test> cd ../analysis
+analysis> mkdir lists
+analysis> cd lists
+lists> mkdir myListsFolder1
+lists> cd myListsFolder1
+```
+
+It is advisable to create a file in your `lists` directory to describe what the different lists folders contain.
+
+Then create your output lists by using the `createOutputListForData.py` and `createOutputListForData.py` scripts. You must specify the path where are stored the crab folders with the "-p" or "--path" option.
+
+```bash
+myListsFolder1> ../../../test/createOutputListForData.py -p ../../../test
+myListsFolder1> ../../../test/createOutputListForMC.py -p ../../../test
+```
