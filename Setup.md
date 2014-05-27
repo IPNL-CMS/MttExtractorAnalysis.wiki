@@ -37,4 +37,4 @@ In the `src` directory of the CMSSW package, run
     scram b -j8
 
   [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.0/DEPENDENCIES.md
-  [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.0/POST_INSTALL.md
+  [2]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.0/POST_INSTALL.md
