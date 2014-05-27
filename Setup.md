@@ -4,7 +4,7 @@
 
 | CMSSW         | Tag         | PatExtractor tag | Instructions |
 | ------------- |-------------|:--------------------:|--------------|
-| CMSSW 5.3.18  | `53x_v1.0`  | `53x_v1.0` or more recent | [dependencies][1] |
+| CMSSW 5.3.18  | `53x_v1.0`  | `53x_v1.0` or more recent | [dependencies][1] [post-installation][2] |
 
 ### Step 2 - Setup dependencies
 
@@ -16,7 +16,10 @@ You need to install the PatExtractor package before MttExtractorAnalysis. You ca
 
 Follow the *dependencies* instructions indicated in the link in the table corresponding to the version you want to install. If there's no link, it means nothing needs to be done.
 
-### Step 3 - Install the MttExtractorAnalysis package
+### Step 3 - Post-installation instructions
+
+Follow the *post-installation* instructions indicated in the link in the table corresponding to the version you want to install. If there's no link, it means nothing needs to be done.
+### Step 4 - Install the MttExtractorAnalysis package
 
 Be sure to be in the `src` directory of the CMSSW release.
 
@@ -27,10 +30,11 @@ Be sure to be in the `src` directory of the CMSSW release.
     git checkout <tag>
     cd ..
 
-### Step 4 - Build
+### Step 5 - Build
 
 In the `src` directory of the CMSSW package, run
 
     scram b -j8
 
   [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.0/DEPENDENCIES.md
+  [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.0/POST_INSTALL.md
