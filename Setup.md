@@ -4,7 +4,7 @@
 
 | CMSSW         | Tag         | PatExtractor tag | Instructions |
 | ------------- |-------------|:--------------------:|--------------|
-| CMSSW 5.3.18  | `53x_v1.2`  | `53x_v1.0` or more recent | [dependencies][1] [post-installation][2] |
+| CMSSW 5.3.18  | `53x_v1.3`  | `53x_v1.0` or more recent | [dependencies][1] [post-installation][2] |
 
 ### Step 2 - Setup dependencies
 
@@ -36,5 +36,5 @@ In the `src` directory of the CMSSW package, run
 
     scram b -j8
 
-  [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.2/DEPENDENCIES.md
-  [2]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.2/POST_INSTALL.md
+  [1]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.3/DEPENDENCIES.md
+  [2]: https://github.com/IPNL-CMS/MttExtractorAnalysis/blob/53x_v1.3/POST_INSTALL.md
