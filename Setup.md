@@ -4,7 +4,7 @@
 
 | CMSSW         | Tag         | PatExtractor tag | Instructions |
 | ------------- |-------------|:--------------------:|--------------|
-| CMSSW 5.3.18  | `53x_v1.4`  | `53x_v1.1` or more recent | [dependencies][1] [post-installation][2] |
+| CMSSW 5.3.18  | `53x_v1.4`  | `53x_v1.4` or more recent | [dependencies][1] [post-installation][2] |
 | CMSSW 7.3.5 or more recent  | `73x_v1.0`  | `73x_v1.0` or more recent | [dependencies][3] [post-installation][4] |
 
 ### Step 2 - Setup dependencies
